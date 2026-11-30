@@ -22,10 +22,7 @@ This map links IAM Analyst job requirements to the work completed in this case s
 
 <BR>
 
-## 🔍 Areas of Interest
 
-- **Microsoft Entra ID:** Configuring and testing SAML SSO in a lab environment.
-- **PowerShell and Microsoft Graph:** Exploring user attributes, group membership and application assignments.
 
 
 ---
